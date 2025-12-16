@@ -1,0 +1,21 @@
+body{
+   background-color: white;
+      background-image: url(images\ b.jpg);
+}
+a{
+   text-decoration: none;
+   color: brown;
+   font-size: 30px;
+}
+p{
+   font-size: 40px;
+}
+body {
+font-family: Arial, Helvetica, sans-serif;
+}
+table-iles {
+   background-origin: padding-box;
+   margin: 50px auto;
+   font-size: 20px;
+   font-weight: bold;
+}
